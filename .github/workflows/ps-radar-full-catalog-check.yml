@@ -1,0 +1,40 @@
+name: PS Radar PS5 Catalog Isolated Check
+on:
+  push:
+    branches: ['test/ps-radar-full-catalog-runner']
+    paths: ['.github/workflows/ps-radar-full-catalog-check.yml']
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install browser runtime
+        run: |
+          npm install --no-save playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Discover all PS5 concepts and verify paid products
+        run: node ps-radar/scripts/collect-store-catalog-v232.mjs
+      - name: Link official gameplay expansions
+        run: node ps-radar/scripts/link-expansions-v232.mjs
+      - name: Refresh upcoming and actual release transitions
+        run: node ps-radar/scripts/refresh-upcoming-v232.mjs
+      - name: Validate game and expansion product intent
+        run: node ps-radar/scripts/sanitize-catalog-v232.mjs
+      - name: Build compact mobile catalog
+        run: node ps-radar/scripts/build-app-catalog-v232.mjs
+      - name: Upload collection evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ps-radar-full-catalog-evidence
+          path: |
+            ps-radar/data/store-discovery-v232.json
+            ps-radar/data/store-catalog-v232.json
