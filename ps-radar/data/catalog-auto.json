@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:44:18.925Z",
+  "generatedAt": "2026-12-19T09:20:03.182Z",
   "source": "playstation-official-gameslist-api",
   "sourcePage": "https://www.playstation.com/ko-kr/ps-plus/games/",
   "sources": {
@@ -53,7 +53,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -85,7 +85,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -117,7 +117,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -149,7 +149,7 @@
       "ageRating": "GRAC Refused Classification",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -182,7 +182,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -215,7 +215,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -248,7 +248,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -280,7 +280,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -312,7 +312,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -346,7 +346,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -381,7 +381,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -413,7 +413,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -445,7 +445,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -477,7 +477,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -511,7 +511,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -543,7 +543,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -575,7 +575,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -608,7 +608,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -642,7 +642,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -675,7 +675,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -707,7 +707,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -739,7 +739,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -771,7 +771,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -805,7 +805,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -837,7 +837,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -870,7 +870,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -902,7 +902,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -937,7 +937,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -970,7 +970,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1004,7 +1004,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1037,7 +1037,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1069,7 +1069,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1102,7 +1102,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1135,7 +1135,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1170,7 +1170,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1202,7 +1202,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1235,7 +1235,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1267,7 +1267,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1301,7 +1301,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1335,7 +1335,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1367,7 +1367,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1399,7 +1399,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1433,7 +1433,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1466,7 +1466,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1499,7 +1499,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1533,7 +1533,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1566,7 +1566,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1599,7 +1599,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1633,7 +1633,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1665,7 +1665,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1699,7 +1699,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1734,7 +1734,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1766,7 +1766,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1800,7 +1800,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1832,7 +1832,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1865,7 +1865,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1899,7 +1899,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1931,7 +1931,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -1964,13 +1964,13 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
     {
       "id": "catalog-auto-94e4d0a4e8c74d",
-      "title": "CONSCRIPT",
+      "title": "CONSCRIPT: Director's Cut",
       "type": "catalog",
       "categories": [
         "catalog"
@@ -1989,7 +1989,7 @@
       "price": "PS Plus 스페셜",
       "tag": "PlayStation Plus 공식 전체 목록",
       "store": "https://store.playstation.com/ko-kr/concept/10010232",
-      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202405/2010/e0a5d7a111689a405c31627d2a88e098bff5be7d1b2547f7.png",
+      "image": "https://image.api.playstation.com/vulcan/ap/rnd/202612/1115/f77cdbf665dc40d555836e8e7c657cee367ca3230c5cd715.png",
       "releaseDate": "2024-07-22T15:00:00Z",
       "storeGenre": "Horror",
       "productId": "EP4064-PPSA21129_00-CONSCRIPT0000000",
@@ -1997,7 +1997,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2030,7 +2030,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2064,7 +2064,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2096,7 +2096,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2129,7 +2129,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2161,7 +2161,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2194,7 +2194,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2227,7 +2227,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2261,7 +2261,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2294,7 +2294,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2327,7 +2327,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2361,7 +2361,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2394,7 +2394,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2428,7 +2428,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2460,7 +2460,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2492,7 +2492,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2525,7 +2525,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2557,7 +2557,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2589,7 +2589,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2622,7 +2622,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2656,7 +2656,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2688,7 +2688,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2721,7 +2721,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2753,7 +2753,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2787,7 +2787,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2819,7 +2819,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2853,7 +2853,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2886,7 +2886,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2919,7 +2919,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2952,7 +2952,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -2985,7 +2985,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3017,7 +3017,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3050,7 +3050,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3082,7 +3082,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3115,7 +3115,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3148,7 +3148,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3181,7 +3181,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3213,7 +3213,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3246,7 +3246,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3279,7 +3279,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3312,7 +3312,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3344,7 +3344,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3376,7 +3376,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3409,7 +3409,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3443,7 +3443,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3476,7 +3476,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3509,7 +3509,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3541,7 +3541,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3574,7 +3574,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3608,7 +3608,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3641,7 +3641,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3674,7 +3674,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3706,7 +3706,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3740,7 +3740,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3773,7 +3773,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3805,7 +3805,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3839,7 +3839,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3871,7 +3871,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3905,7 +3905,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3938,7 +3938,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -3971,7 +3971,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4003,7 +4003,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4035,7 +4035,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4069,7 +4069,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4102,7 +4102,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4134,7 +4134,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4167,7 +4167,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4199,7 +4199,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4232,7 +4232,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4265,7 +4265,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4300,7 +4300,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4333,7 +4333,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4368,7 +4368,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4402,7 +4402,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4435,7 +4435,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4467,7 +4467,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4499,7 +4499,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4534,7 +4534,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4567,7 +4567,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4601,7 +4601,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4634,7 +4634,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4668,7 +4668,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4701,7 +4701,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4734,7 +4734,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4769,7 +4769,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4803,7 +4803,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4835,7 +4835,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4869,7 +4869,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4901,7 +4901,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4934,7 +4934,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -4968,7 +4968,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5000,7 +5000,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5032,7 +5032,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5066,7 +5066,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5098,7 +5098,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5130,7 +5130,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5162,7 +5162,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5195,7 +5195,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5227,7 +5227,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5259,7 +5259,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5291,7 +5291,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5324,7 +5324,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5357,7 +5357,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5390,7 +5390,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5423,7 +5423,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5455,7 +5455,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5489,7 +5489,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5521,7 +5521,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5554,7 +5554,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5588,7 +5588,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5621,7 +5621,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5654,7 +5654,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5686,7 +5686,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5719,7 +5719,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5754,7 +5754,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5787,7 +5787,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5820,7 +5820,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5853,7 +5853,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5886,7 +5886,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5918,7 +5918,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5950,7 +5950,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -5982,7 +5982,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6015,7 +6015,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6047,7 +6047,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6079,7 +6079,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6113,7 +6113,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6148,7 +6148,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6180,7 +6180,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6213,7 +6213,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6245,7 +6245,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6277,7 +6277,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6311,7 +6311,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6343,7 +6343,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6376,7 +6376,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6409,7 +6409,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6442,7 +6442,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6476,7 +6476,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6510,7 +6510,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6543,7 +6543,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6576,7 +6576,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6609,7 +6609,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6641,7 +6641,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6673,7 +6673,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6706,7 +6706,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6740,7 +6740,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6774,7 +6774,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6806,7 +6806,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6838,7 +6838,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6871,7 +6871,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6905,7 +6905,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6937,7 +6937,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -6970,7 +6970,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7002,7 +7002,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7036,7 +7036,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7069,7 +7069,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7102,7 +7102,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7134,7 +7134,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7166,7 +7166,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7199,7 +7199,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7231,7 +7231,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7264,7 +7264,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7297,7 +7297,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7329,7 +7329,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7363,7 +7363,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7395,7 +7395,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7429,7 +7429,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7461,7 +7461,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7493,7 +7493,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7525,7 +7525,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7558,7 +7558,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7591,7 +7591,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7623,7 +7623,7 @@
       "ageRating": "SKOREA All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7655,7 +7655,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7688,7 +7688,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7720,7 +7720,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7752,7 +7752,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7785,7 +7785,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7818,7 +7818,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7851,7 +7851,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7885,7 +7885,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7920,7 +7920,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7954,7 +7954,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -7987,7 +7987,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8020,7 +8020,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8052,7 +8052,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8084,7 +8084,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8117,7 +8117,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8150,7 +8150,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8184,7 +8184,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8218,7 +8218,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8251,7 +8251,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8284,7 +8284,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8316,7 +8316,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8350,7 +8350,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8383,7 +8383,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8415,7 +8415,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8447,7 +8447,7 @@
       "ageRating": "SKOREA 12",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8480,7 +8480,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8514,7 +8514,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8546,7 +8546,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8578,7 +8578,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8610,7 +8610,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8643,7 +8643,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8675,7 +8675,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8708,7 +8708,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8741,7 +8741,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8774,7 +8774,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8808,7 +8808,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8841,7 +8841,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8873,7 +8873,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8905,7 +8905,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8937,7 +8937,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -8969,7 +8969,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9001,7 +9001,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9033,7 +9033,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9066,7 +9066,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9099,7 +9099,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9133,7 +9133,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9166,7 +9166,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9200,7 +9200,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9232,7 +9232,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9265,7 +9265,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9297,7 +9297,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9332,7 +9332,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9364,7 +9364,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9397,7 +9397,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9432,7 +9432,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9464,7 +9464,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9496,7 +9496,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9530,7 +9530,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9563,7 +9563,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9596,7 +9596,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9628,7 +9628,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9660,7 +9660,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9692,7 +9692,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9724,7 +9724,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9757,7 +9757,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9791,7 +9791,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9824,7 +9824,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9857,7 +9857,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9889,7 +9889,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9922,7 +9922,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9957,7 +9957,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -9989,7 +9989,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10021,7 +10021,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10053,7 +10053,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10085,7 +10085,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10118,7 +10118,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10151,7 +10151,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10183,7 +10183,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10215,7 +10215,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10247,7 +10247,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10281,7 +10281,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10315,7 +10315,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10348,7 +10348,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10380,7 +10380,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10413,7 +10413,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10447,7 +10447,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10481,7 +10481,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10514,7 +10514,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10548,7 +10548,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10580,7 +10580,7 @@
       "ageRating": "SKOREA 15",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10612,7 +10612,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10644,7 +10644,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10679,7 +10679,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10713,7 +10713,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10745,7 +10745,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10780,7 +10780,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10813,7 +10813,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10845,7 +10845,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10877,7 +10877,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10910,7 +10910,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10945,7 +10945,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -10979,7 +10979,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11013,7 +11013,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11045,7 +11045,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11077,7 +11077,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11110,7 +11110,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11142,7 +11142,7 @@
       "ageRating": "SKOREA 12",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11174,7 +11174,7 @@
       "ageRating": "SKOREA M",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11206,7 +11206,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11238,7 +11238,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-games-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11271,7 +11271,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11305,7 +11305,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11338,7 +11338,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11372,7 +11372,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11406,7 +11406,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11440,7 +11440,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11473,7 +11473,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11506,7 +11506,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11539,7 +11539,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11572,7 +11572,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11605,7 +11605,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11638,7 +11638,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11671,7 +11671,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11704,7 +11704,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11738,7 +11738,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11771,7 +11771,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11803,7 +11803,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11836,7 +11836,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11869,7 +11869,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11902,7 +11902,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11935,7 +11935,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -11968,7 +11968,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12001,7 +12001,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12034,7 +12034,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12066,7 +12066,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12099,7 +12099,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12132,7 +12132,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12165,7 +12165,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12198,7 +12198,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12231,7 +12231,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12264,7 +12264,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12297,7 +12297,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12330,7 +12330,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12363,7 +12363,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12396,7 +12396,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12430,7 +12430,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12463,7 +12463,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12496,7 +12496,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12529,7 +12529,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12562,7 +12562,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12595,7 +12595,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12629,7 +12629,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12663,7 +12663,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12697,7 +12697,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12730,7 +12730,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12763,7 +12763,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12796,7 +12796,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12828,7 +12828,7 @@
       "ageRating": "SKOREA 12",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12861,7 +12861,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12894,7 +12894,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12927,7 +12927,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12960,7 +12960,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -12994,7 +12994,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13028,7 +13028,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13061,7 +13061,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13094,7 +13094,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13127,7 +13127,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13160,7 +13160,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13193,7 +13193,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13225,7 +13225,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13257,7 +13257,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13289,7 +13289,7 @@
       "ageRating": "SKOREA All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13322,7 +13322,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13355,7 +13355,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13388,7 +13388,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13421,7 +13421,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13455,7 +13455,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13489,7 +13489,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13523,7 +13523,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13556,7 +13556,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13590,7 +13590,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13624,7 +13624,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13657,7 +13657,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13690,7 +13690,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13723,7 +13723,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13756,7 +13756,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13789,7 +13789,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13821,7 +13821,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13854,7 +13854,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13888,7 +13888,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13922,7 +13922,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13955,7 +13955,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -13988,7 +13988,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14021,7 +14021,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14054,7 +14054,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14087,7 +14087,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14119,7 +14119,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14152,7 +14152,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14185,7 +14185,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14218,7 +14218,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14251,7 +14251,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14284,7 +14284,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14317,7 +14317,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14351,7 +14351,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14386,7 +14386,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14419,7 +14419,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14452,7 +14452,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14485,7 +14485,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14518,7 +14518,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14551,7 +14551,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14584,7 +14584,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14617,7 +14617,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14650,7 +14650,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14682,7 +14682,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14715,7 +14715,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14748,7 +14748,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14781,7 +14781,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14814,7 +14814,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14847,7 +14847,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14880,7 +14880,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14914,7 +14914,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14947,7 +14947,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -14980,7 +14980,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15013,7 +15013,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15046,7 +15046,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15079,7 +15079,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15112,7 +15112,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15145,7 +15145,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15178,7 +15178,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15211,7 +15211,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15244,7 +15244,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15277,7 +15277,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15311,7 +15311,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15344,7 +15344,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15377,7 +15377,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15410,7 +15410,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15444,7 +15444,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15478,7 +15478,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15511,7 +15511,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15544,7 +15544,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15577,7 +15577,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15610,7 +15610,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15643,7 +15643,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15676,7 +15676,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15709,7 +15709,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15742,7 +15742,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15775,7 +15775,7 @@
       "ageRating": "GRAC 19+",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15808,7 +15808,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15841,7 +15841,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15874,7 +15874,7 @@
       "ageRating": "GRAC 15+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15907,7 +15907,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15939,7 +15939,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": false,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -15965,14 +15965,14 @@
       "tag": "PlayStation Plus 공식 전체 목록",
       "store": "https://store.playstation.com/ko-kr/concept/10004899",
       "image": "https://image.api.playstation.com/vulcan/ap/rnd/202204/2813/OR4HwTYY1fUjHtPVgtYHtRcg.png",
-      "releaseDate": "2025-07-24T09:00:00Z",
+      "releaseDate": "2022-05-22T18:00:00Z",
       "storeGenre": "Strategy",
-      "productId": "EP4064-PPSA07308_00-SLES022170000000",
+      "productId": "EP4064-CUSA33245_00-SLES022170000000",
       "conceptId": 10004899,
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -16005,7 +16005,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -16038,7 +16038,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -16071,7 +16071,7 @@
       "ageRating": "GRAC 12+",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     },
@@ -16104,7 +16104,7 @@
       "ageRating": "GRAC All",
       "streamingSupported": true,
       "discoverySource": "https://www.playstation.com/bin/imagic/gameslist?locale=ko-kr&categoryList=plus-classics-list",
-      "discoveredAt": "2026-12-18T09:44:18.925Z",
+      "discoveredAt": "2026-12-19T09:20:03.182Z",
       "confidence": 100,
       "dataQuality": "verified"
     }
