@@ -193,5 +193,62 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          base=$(git rev-parse HEAD)
           git commit -m 'Refresh PS Radar v17.7 verified data'
-          git push origin main
+          payload=$(git rev-parse HEAD)
+
+          # Retry only a proven non-fast-forward; never force-push.
+          if push_log=$(git push --porcelain origin HEAD:refs/heads/main 2>&1); then
+            printf '%s\n' "$push_log"
+            exit 0
+          fi
+          printf '%s\n' "$push_log"
+          if ! grep -Eq '\[rejected\][[:space:]]+\((fetch first|non-fast-forward)\)' <<< "$push_log"; then
+            exit 1
+          fi
+
+          # Checkout is shallow by default. Bound history recovery and stop if
+          # the original base cannot be proven to be an ancestor.
+          if [ "$(git rev-parse --is-shallow-repository)" = true ]; then
+            git fetch --no-tags --deepen=64 origin main
+          else
+            git fetch --no-tags origin main
+          fi
+          latest=$(git rev-parse FETCH_HEAD)
+          if [ "$base" = "$latest" ] || ! git merge-base --is-ancestor "$base" "$latest"; then
+            echo 'Cannot prove a linear advance; stopping without retry.'
+            exit 1
+          fi
+          if [ -n "$(git rev-list --merges "$base..$latest")" ]; then
+            echo 'Intervening merge; stopping without retry.'
+            exit 1
+          fi
+
+          # Inspect every intervening commit, including edit-then-revert.
+          # Only these two independently generated files are known safe.
+          commits=$(git rev-list --reverse "$base..$latest")
+          for revision in $commits; do
+            changed=$(git diff-tree --no-commit-id --name-only --no-renames -r "$revision")
+            while IFS= read -r path; do
+              case "$path" in
+                ps-radar/data/catalog-auto.json|ps-radar/data/game-info-v229.json) ;;
+                *) echo "Unexpected intervening path: $path; stopping."; exit 1 ;;
+              esac
+            done <<< "$changed"
+          done
+
+          # A clean worktree avoids replaying unstaged output (deal-trends)
+          # or the older runnable package. The successful QA remains valid
+          # only if every validated output is byte-for-byte unchanged.
+          retry_dir=$(mktemp -d)
+          trap 'git worktree remove --force "$retry_dir" 2>/dev/null || true' EXIT
+          git worktree add --detach "$retry_dir" "$latest"
+          git -C "$retry_dir" cherry-pick "$payload"
+          for path in ps-radar/data/deals-auto.json ps-radar/data/deal-history.json ps-radar/data/upcoming.json; do
+            if [ "$(git rev-parse "$payload:$path")" != "$(git -C "$retry_dir" rev-parse "HEAD:$path")" ]; then
+              echo "Validated output changed: $path; stopping."
+              exit 1
+            fi
+          done
+          echo 'Verified unchanged QA-passed snapshot; retrying once.'
+          git -C "$retry_dir" push --porcelain origin HEAD:refs/heads/main
